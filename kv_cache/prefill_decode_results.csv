@@ -1,0 +1,7 @@
+input_tokens,max_new_tokens,prefill_time_s,decode_time_s,total_time_s,tpot_s,tokens_per_s,peak_gpu_mem_gb,sample_output
+49,64,0.7089109420776367,2.753906011581421,3.621000289916992,0.04371279383462573,17.674674088873694,0.9502825736999512,tn、memory management。大模型推理包括 prefill、decode、KV cache、attention、memory management。大模型推理包括 prefill、decode、KV cache、attention、memory management。大模型推理包括 prefill、decode、KV cache、attention、memory management。大模型推理包括 prefill、decode
+194,64,0.06211519241333008,2.896251916885376,3.586121082305908,0.04597225264897422,17.846580896495393,0.9941697120666504,显存管理。大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill
+391,64,0.1454157829284668,3.627915143966675,5.027520418167114,0.057585954666137695,12.729933382017474,1.0551986694335938,...大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、
+785,64,0.05141162872314453,2.7888786792755127,5.230932950973511,0.04426791554405576,12.234911171646576,1.1751961708068848,"
+
+大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、KV cache、attention、显存管理。大模型推理包括 prefill、decode、"
