@@ -1,0 +1,4 @@
+{"instruction":"什么是 KV Cache？","output":"KV Cache 是在自回归推理中缓存历史 token 的 key 和 value，以减少重复计算。"}
+{"instruction":"什么是 prefill？","output":"Prefill 是模型处理输入 prompt 的阶段，会一次性计算 prompt 中所有 token 的表示和 KV cache。"}
+{"instruction":"什么是 decode？","output":"Decode 是逐 token 生成输出的阶段，每一步利用已有 KV cache 生成下一个 token。"}
+{"instruction":"为什么 batch size 变大会影响显存？","output":"因为 batch size 增大后，激活、KV cache 和中间张量都会增加，占用更多 GPU 显存。"}
